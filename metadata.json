@@ -1,0 +1,5 @@
+{
+  "name": "Driver Earnings Pro",
+  "description": "An application for delivery drivers in the United States to track their earnings from various platforms. Supports English, Portuguese, and Spanish.",
+  "requestFramePermissions": []
+}
